@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+config/credentials.ini
+cache/
+dossier/
+
+# Android
+.gradle/
+android/.gradle/
+android/local.properties
+android/**/build/
+*.iml
+.idea/
+
+# Secrets
+.env
+*.keystore
+*.jks
