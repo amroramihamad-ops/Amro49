@@ -5,7 +5,7 @@ Private wrapper project for the GPL-3 Osintgram web application.
 ## Layout
 
 - `server/`: upstream Osintgram source.
-- `android/`: small Android WebView client. It asks for the HTTPS URL of your deployed Osintgram server and remembers it locally.
+- `android/`: native Android client. It sends HTTPS JSON requests directly to the Osintgram API; it does not embed or open the web page.
 - `.github/workflows/android.yml`: builds a debug APK on GitHub Actions and stores it as a workflow artifact.
 
 ## Run the server
@@ -22,6 +22,6 @@ Put an HTTPS reverse proxy and authentication in front of it before using it fro
 
 ## Build the APK
 
-Open **Actions → Build Android APK → Run workflow**. Download `amro49-debug-apk` from the completed run. On first launch, enter the HTTPS URL of the server.
+Open **Actions → Build Android APK → Run workflow**. Download `amro49-debug-apk` from the completed run. On first launch, enter the HTTPS server URL, an optional public username, and an analysis question. The app calls `/api/query` directly.
 
 The Android wrapper and the Osintgram source are distributed under the applicable licenses. See `server/LICENSE`.
